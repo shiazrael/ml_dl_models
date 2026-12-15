@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2,folds,rows_scored
+Linear Regression,2.8466,3.8819,-3.7526,5,95
+Random Forest,2.2311,3.1037,-2.0381,5,95
+Gradient Boosting,2.3902,3.2971,-2.4285,5,95

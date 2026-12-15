@@ -1,0 +1,1195 @@
+participant_id,date,app_name,duration_minutes,snapshot_time,counts_toward_screen_time,data_source,original_data_source_label,provenance_note,is_simulated,source_file_id,app_category
+P01,2026-10-26,TikTok,94.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-26,Instagram,66.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-26,Safari,32.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,WhatsApp,28.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,Spotify,22.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,YouTube,18.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,X,14.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-26,Messenger,11.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,Facebook,9.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-26,Shopify POS,8.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,Google Maps,6.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,Snapchat,5.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-26,ChatGPT,4.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,Gmail,3.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,Camera,2.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-26,Settings,1.0000,9:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Instagram,102.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-27,TikTok,81.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-27,WhatsApp,34.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Safari,27.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Spotify,24.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Facebook,19.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-27,X,12.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-27,Messenger,10.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Shopify POS,9.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,bdtdistrict.ae,7.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Google Maps,6.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Photos,5.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Snapchat,4.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-27,ChatGPT,3.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Gmail,2.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-27,Wallet,1.0000,10:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,TikTok,137.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-28,Instagram,108.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-28,WhatsApp,37.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Safari,19.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,X,16.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-28,Spotify,15.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Shortcuts,14.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Facebook,13.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-28,Shopify POS,12.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,bdtdistrict.ae,8.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,google.com,7.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Mobile Legends: Bang Bang,7.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Passwords,7.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Messenger,6.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Code Scanner,6.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Collect by WeTransfer,5.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Loyverse POS,5.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Snapchat,4.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-28,Messages,3.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Gmail,3.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,accounts.google.com,2.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,UAE PASS,2.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Web,2.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,help.shopify.com,1.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Camera,1.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Files,1.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,PS App,1.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Block Blast!,1.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,accounts.shopify.com,1.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Google Drive – online backup,0.9800,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Wallet,0.8700,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Photos,0.6700,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Bath Spa Uni,0.5300,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Chrome,0.4500,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,User Authentication,0.4500,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Shortcuts,0.3800,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,ChatGPT,0.2800,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Howbout,0.2300,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,ultra.bathspa.ac.uk,0.2200,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,AuthenticationServicesUI,0.2000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Authenticator,0.1700,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,GameOverlayUI,0.1500,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Screenshots,0.1300,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Notes,0.0700,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,NanoWebSheet,0.0500,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,login.microsoftonline.com,0.0200,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-28,Translate,0.0200,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,TikTok,108.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-29,Instagram,91.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-29,Safari,24.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,WhatsApp,31.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,Spotify,18.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,X,17.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-29,Facebook,15.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-29,Messenger,9.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,Shopify POS,11.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,Code Scanner,7.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,bdtdistrict.ae,6.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,Google Maps,5.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,Snapchat,4.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-29,ChatGPT,3.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,Photos,2.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,Gmail,1.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-29,Settings,1.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Instagram,137.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-30,TikTok,110.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-30,Facebook,29.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-30,Safari,25.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,WhatsApp,21.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Spotify,19.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Messenger,18.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,X,14.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-30,bdtdistrict.ae,14.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Photos,6.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Google Maps,6.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,google.com,4.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,nol Pay,4.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Snapchat,4.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-30,RTA Dubai,4.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,myshipments.emx.ae,4.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Messages,4.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Block Blast!,3.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,PS App,2.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Code Scanner,2.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,accounts.google.com,1.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Gmail,1.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Settings,1.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,NanoWebSheet,1.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,accounts.shopify.com,1.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,www-1555g.bookeo.com,1.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,ChatGPT,1.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Web,1.0000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Shopify POS,0.7300,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,UAE PASS,0.6800,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,xcape-reality.com,0.5300,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,cinemauae.com,0.3000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,uae.voxcinemas.com,0.3000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,User Authentication,0.1500,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Setup,0.1500,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Calendar,0.1000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Chrome,0.1000,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,GameOverlayUI,0.0800,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Shortcuts,0.0500,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,ids.uaepass.ae,0.0500,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Phone,0.0300,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-30,Bible,0.0300,11:16 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Instagram,123.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-31,TikTok,86.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-31,WhatsApp,42.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Safari,29.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Spotify,26.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Facebook,22.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-31,X,18.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-31,Messenger,13.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,YouTube,12.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Shopify POS,10.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Google Maps,8.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Snapchat,6.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-10-31,Photos,5.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,ChatGPT,4.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Gmail,3.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Camera,2.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Wallet,1.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-10-31,Settings,1.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,TikTok,86.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-01,Instagram,68.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-01,WhatsApp,34.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,Safari,28.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,Spotify,23.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,X,16.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-01,Facebook,14.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-01,Messenger,10.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,Shopify POS,9.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,Google Maps,6.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,Snapchat,5.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-01,Photos,4.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,ChatGPT,3.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,Gmail,2.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-01,Wallet,1.0000,9:18 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,TikTok,77.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-02,WhatsApp,39.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,Safari,24.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,Spotify,21.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,Facebook,18.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-02,X,13.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-02,Messenger,11.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,Shopify POS,10.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,bdtdistrict.ae,8.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,Google Maps,5.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,Snapchat,4.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-02,ChatGPT,3.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,Photos,2.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,Settings,1.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-02,Instagram,99.0000,9:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-03,Safari,31.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,WhatsApp,29.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,Spotify,20.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,X,17.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-03,Facebook,14.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-03,Messenger,9.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,Shopify POS,11.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,Code Scanner,6.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,Google Maps,5.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,Snapchat,4.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-03,ChatGPT,3.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,Gmail,2.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,Camera,1.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-03,TikTok,111.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-03,Instagram,84.0000,10:06 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-04,Safari,26.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,Spotify,25.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,Facebook,21.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-04,X,15.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-04,Messenger,12.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,YouTube,11.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,Shopify POS,9.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,Google Maps,7.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,Snapchat,5.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-04,Photos,4.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,ChatGPT,3.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,Gmail,2.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,Wallet,1.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-04,Instagram,122.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-04,TikTok,93.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-04,WhatsApp,41.0000,9:31 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-05,Spotify,18.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-05,Facebook,16.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-05,X,12.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-05,Messenger,8.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-05,Shopify POS,8.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-05,Google Maps,5.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-05,Snapchat,4.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-05,Photos,3.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-05,ChatGPT,2.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-05,Gmail,1.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-05,TikTok,78.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-05,Instagram,72.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-05,WhatsApp,36.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-05,Safari,22.0000,10:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Instagram,106.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-06,TikTok,89.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-06,WhatsApp,38.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Safari,30.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Spotify,24.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Facebook,20.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-06,X,18.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-06,Messenger,13.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Shopify POS,12.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,bdtdistrict.ae,7.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Google Maps,6.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Snapchat,5.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-06,ChatGPT,4.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Photos,3.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Gmail,2.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-06,Settings,1.0000,9:53 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,Instagram,91.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-07,WhatsApp,43.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,Safari,27.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,Spotify,22.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,X,16.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-07,Facebook,15.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-07,Messenger,11.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,Shopify POS,10.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,YouTube,9.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,Google Maps,6.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,Snapchat,4.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-07,Photos,3.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,ChatGPT,2.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,Wallet,1.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-07,TikTok,97.0000,10:27 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-08,WhatsApp,34.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,Safari,28.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,Spotify,23.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,X,16.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-08,Facebook,14.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-08,Messenger,10.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,Shopify POS,9.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,Google Maps,6.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,Snapchat,5.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-08,Photos,4.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,ChatGPT,3.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,Gmail,2.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,Wallet,1.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-08,TikTok,86.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-08,Instagram,68.0000,9:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-09,Safari,24.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-09,Spotify,21.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-09,Facebook,18.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-09,X,13.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-09,Messenger,11.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-09,Shopify POS,10.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-09,bdtdistrict.ae,8.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-09,Google Maps,5.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-09,Snapchat,4.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-09,ChatGPT,3.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-09,Photos,2.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-09,Settings,1.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-09,Instagram,99.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-09,TikTok,77.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-09,WhatsApp,39.0000,10:02 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,Spotify,20.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,X,17.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-10,Facebook,14.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-10,Messenger,9.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,Shopify POS,11.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,Code Scanner,6.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,Google Maps,5.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,Snapchat,4.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-10,ChatGPT,3.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,Gmail,2.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,Camera,1.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,TikTok,111.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-10,Instagram,84.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-10,Safari,31.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-10,WhatsApp,29.0000,9:46 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,Instagram,122.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-11,TikTok,93.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-11,WhatsApp,41.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,Safari,26.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,Spotify,25.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,Facebook,21.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-11,X,15.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-11,Messenger,12.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,YouTube,11.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,Shopify POS,9.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,Google Maps,7.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,Snapchat,5.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-11,Photos,4.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,ChatGPT,3.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,Gmail,2.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-11,Wallet,1.0000,10:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,Instagram,72.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-12,WhatsApp,36.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,Safari,22.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,Spotify,18.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,Facebook,16.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-12,X,12.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-12,Messenger,8.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,Shopify POS,8.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,Google Maps,5.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,Snapchat,4.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-12,Photos,3.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,ChatGPT,2.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,Gmail,1.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-12,TikTok,78.0000,9:37 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-13,WhatsApp,38.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Safari,30.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Spotify,24.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Facebook,20.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-13,X,18.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-13,Messenger,13.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Shopify POS,12.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,bdtdistrict.ae,7.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Google Maps,6.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Snapchat,5.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-13,ChatGPT,4.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Photos,3.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Gmail,2.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Settings,1.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,other
+P01,2026-11-13,Instagram,106.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P01,2026-11-13,TikTok,89.0000,10:11 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P01_app_usage_original.csv,social_media
+P02,2026-10-26,TikTok,189.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-26,Instagram,96.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-26,MyFitnessPal,45.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,Snapchat,19.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-26,Safari,19.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,WhatsApp,16.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,Botim,12.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,Spotify,9.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,X,5.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-26,Messenger,5.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,Facebook,4.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-26,Gmail,4.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,ChatGPT,3.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,Photos,3.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,Google Maps,2.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-26,Settings,1.0000,9:47 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,Google Maps,376.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,TikTok,82.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-27,Instagram,46.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-27,MyFitnessPal,43.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,Safari,17.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,WhatsApp,13.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,Botim,8.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,Spotify,8.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,X,4.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-27,Messenger,4.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,Facebook,3.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-27,Gmail,3.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,ChatGPT,2.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,Photos,2.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-27,Settings,1.0000,11:08 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,Botim,240.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,TikTok,107.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-28,Instagram,97.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-28,Photos,49.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,MyFitnessPal,46.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,Safari,3.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,WhatsApp,3.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,Spotify,2.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,X,1.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-28,Messenger,1.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,Facebook,1.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-28,Gmail,1.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,ChatGPT,1.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,Google Maps,1.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-28,Settings,1.0000,10:36 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,Instagram,128.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-29,TikTok,119.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-29,Botim,52.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,MyFitnessPal,33.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,WhatsApp,12.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,Safari,8.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,Spotify,4.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,X,2.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-29,Messenger,2.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,Facebook,2.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-29,Gmail,2.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,ChatGPT,1.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,Photos,1.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,Google Maps,1.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-29,Settings,1.0000,9:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,TikTok,212.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-30,Instagram,56.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-30,Safari,31.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,MyFitnessPal,25.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,Hevy,14.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,WhatsApp,14.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,Spotify,14.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,X,8.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-30,Messenger,8.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,Facebook,6.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-30,Gmail,6.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,ChatGPT,4.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,Photos,4.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,Google Maps,3.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-30,Settings,2.0000,9:58 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,Google Maps,130.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,TikTok,104.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-31,Instagram,103.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-31,MyFitnessPal,30.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,WhatsApp,20.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,Safari,18.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,Spotify,12.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,X,6.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-31,Messenger,6.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,Facebook,4.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-10-31,Gmail,4.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,ChatGPT,4.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,Photos,4.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-10-31,Settings,2.0000,10:24 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,Google Maps,125.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,TikTok,54.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-01,Instagram,29.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-01,Snapchat,23.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-01,MyFitnessPal,21.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,Safari,20.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,WhatsApp,16.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,Spotify,10.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,X,5.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-01,Messenger,5.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,Facebook,4.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-01,Gmail,4.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,ChatGPT,3.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,Photos,3.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-01,Settings,1.0000,9:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,TikTok,175.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-02,Instagram,129.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-02,Botim,93.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,MyFitnessPal,40.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,SimpleTally,20.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,Safari,12.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,WhatsApp,9.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,Spotify,6.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,X,3.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-02,Messenger,3.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,Facebook,2.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-02,Gmail,2.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,ChatGPT,2.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,Photos,2.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,Google Maps,1.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-02,Settings,1.0000,10:12 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-03,TikTok,268.0000,11:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-03,Botim,217.0000,11:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-03,Instagram,80.0000,11:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-03,Camera,57.0000,11:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-03,MyFitnessPal,38.0000,11:19 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,Botim,161.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,Instagram,153.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-04,TikTok,90.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-04,Safari,39.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,MyFitnessPal,31.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,WhatsApp,10.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,Spotify,6.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,X,3.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-04,Messenger,3.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,Facebook,2.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-04,Gmail,2.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,ChatGPT,2.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,Photos,2.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,Google Maps,1.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-04,Settings,1.0000,11:42 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,TikTok,225.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-05,Instagram,110.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-05,MyFitnessPal,53.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,Vibes Staffing,49.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,Safari,40.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,Botim,36.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,WhatsApp,31.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,Spotify,19.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,X,10.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-05,Messenger,10.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,Facebook,7.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-05,Gmail,7.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,ChatGPT,6.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,Photos,6.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,Google Maps,4.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-05,Settings,3.0000,11:03 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,TikTok,135.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-06,Botim,48.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,Instagram,37.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-06,MyFitnessPal,31.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,Gemini,28.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,Safari,15.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,WhatsApp,11.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,Spotify,6.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,X,3.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-06,Messenger,3.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,Facebook,2.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-06,Gmail,2.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,ChatGPT,2.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,Photos,2.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,Google Maps,1.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-06,Settings,1.0000,9:33 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,TikTok,201.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-07,Instagram,137.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-07,MyFitnessPal,38.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,Botim,29.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,ChatGPT,27.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,Safari,10.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,WhatsApp,8.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,Spotify,5.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,X,3.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-07,Messenger,3.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,Facebook,2.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-07,Gmail,2.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,Photos,1.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,Google Maps,1.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-07,Settings,1.0000,10:05 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,TikTok,159.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-08,Instagram,127.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-08,Botim,30.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,MyFitnessPal,27.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,Safari,13.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,WhatsApp,12.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,Noon,11.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,Spotify,7.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,X,4.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-08,Messenger,4.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,Facebook,3.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-08,Gmail,3.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,ChatGPT,2.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,Photos,2.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,Google Maps,2.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-08,Settings,1.0000,9:52 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,TikTok,140.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-09,Instagram,95.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-09,Botim,55.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,MyFitnessPal,34.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,WhatsApp,18.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,Safari,13.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,Spotify,7.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,X,4.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-09,Messenger,4.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,Facebook,3.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-09,Gmail,3.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,ChatGPT,2.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,Photos,2.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,Google Maps,2.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,Settings,1.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-09,Snapchat,1.0000,9:38 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-10,TikTok,182.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-10,Instagram,108.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-10,Botim,72.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,MyFitnessPal,41.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,Google Maps,27.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,Safari,7.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,WhatsApp,6.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,Spotify,3.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,X,2.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-10,Messenger,2.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,Facebook,1.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-10,Gmail,1.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,ChatGPT,1.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,Photos,1.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,Settings,1.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-10,Snapchat,1.0000,10:21 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-11,Google Maps,190.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,TikTok,110.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-11,Botim,85.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,Instagram,65.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-11,MyFitnessPal,38.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,Safari,9.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,WhatsApp,8.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,Spotify,5.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,X,3.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-11,Messenger,3.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,Facebook,2.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-11,Gmail,2.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,ChatGPT,2.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,Photos,2.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,Settings,1.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-11,Snapchat,1.0000,10:57 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-12,TikTok,118.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-12,Instagram,80.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-12,MyFitnessPal,36.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,Botim,31.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,Hevy,22.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,Safari,15.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,WhatsApp,12.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,Spotify,7.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,X,4.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-12,Messenger,4.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,Facebook,3.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-12,Gmail,3.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,ChatGPT,2.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,Photos,2.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,Google Maps,2.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,Settings,1.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-12,Snapchat,1.0000,9:14 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-13,TikTok,160.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-13,Instagram,112.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-13,Botim,48.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,MyFitnessPal,29.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,Safari,24.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,WhatsApp,15.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,Spotify,9.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,X,5.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-13,Messenger,5.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,Facebook,3.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P02,2026-11-13,Gmail,3.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,ChatGPT,3.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,Photos,3.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,Google Maps,2.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,Settings,1.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,other
+P02,2026-11-13,Snapchat,1.0000,10:09 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P02_app_usage_original.csv,social_media
+P03,2026-10-26,YouTube,59.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,Instagram,44.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-26,WhatsApp,20.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,ChatGPT,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,X,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-26,Snapchat,13.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-26,Google Docs,10.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,Discord,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,Spotify,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,Gmail,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,Google Maps,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,Photos,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,Settings,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,Calendar,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-26,Camera,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-27,ChatGPT,34.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-27,Google Docs,21.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-27,Safari,21.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-27,YouTube,19.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-27,WhatsApp,16.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-27,Snapchat,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-27,TikTok,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-27,Facebook,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-27,X,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-27,Google Maps,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-27,Calendar,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-27,Settings,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-27,Camera,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,TikTok,85.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-28,Instagram,69.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-28,Snapchat,30.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-28,Notion,29.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,WhatsApp,26.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Messenger,24.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Safari,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Spotify,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Discord,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Google Maps,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Camera,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Calendar,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Photos,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Gmail,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-28,Settings,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,TikTok,48.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-29,Instagram,27.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-29,X,12.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-29,Discord,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Messenger,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Snapchat,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-29,Spotify,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Google Docs,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Quizlet,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Calendar,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Gmail,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Google Maps,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Photos,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Camera,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-29,Settings,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Instagram,53.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-30,TikTok,44.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-30,WhatsApp,21.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Notion,20.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Discord,16.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Spotify,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Messenger,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Snapchat,10.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-30,Google Docs,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Gmail,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Settings,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Photos,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Calendar,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Camera,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-30,Google Maps,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-31,ChatGPT,24.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-31,Safari,17.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-31,Quizlet,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-31,Snapchat,12.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-31,X,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-10-31,WhatsApp,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-31,YouTube,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-31,Spotify,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-31,Calendar,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-31,Camera,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-10-31,Google Maps,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,TikTok,55.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-01,YouTube,53.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Snapchat,18.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-01,WhatsApp,18.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Discord,16.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Facebook,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-01,Notion,13.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Safari,10.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Spotify,10.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Google Maps,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Calendar,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Camera,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Settings,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-01,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,ChatGPT,32.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,Safari,30.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,Notion,28.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,TikTok,12.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-02,Spotify,10.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,Instagram,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-02,Snapchat,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-02,WhatsApp,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,X,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-02,Facebook,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-02,Calendar,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,Settings,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,Camera,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-02,Google Maps,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Instagram,37.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-03,Notion,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Discord,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Messenger,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Snapchat,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-03,Spotify,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Quizlet,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Gmail,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Settings,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Camera,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Google Maps,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-03,Calendar,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-04,Safari,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-04,Notion,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-04,Google Docs,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-04,TikTok,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-04,WhatsApp,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-04,YouTube,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-04,Facebook,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-04,Gmail,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-04,Settings,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,ChatGPT,22.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,Google Docs,21.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,Notion,21.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,YouTube,12.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,Instagram,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-05,Facebook,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-05,Spotify,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,Discord,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,Photos,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,Camera,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,Google Maps,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,Settings,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-05,Calendar,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,Instagram,45.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-06,TikTok,41.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-06,YouTube,31.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,WhatsApp,17.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,ChatGPT,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,Safari,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,Discord,13.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,X,12.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-06,Spotify,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,Gmail,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,Google Maps,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,Settings,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,Calendar,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-06,Camera,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,Instagram,98.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-07,TikTok,68.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-07,Snapchat,27.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-07,Quizlet,25.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,Notion,19.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,X,19.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-07,Facebook,18.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-07,Discord,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,Spotify,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,Calendar,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,Gmail,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,Settings,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,Camera,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,Photos,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-07,Google Maps,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-08,Notion,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-08,Safari,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-08,Google Docs,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-08,Snapchat,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-08,TikTok,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-08,Discord,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-08,X,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-08,Photos,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,YouTube,58.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,TikTok,51.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-09,Messenger,18.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,ChatGPT,16.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Snapchat,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-09,WhatsApp,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Quizlet,13.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Spotify,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Discord,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Settings,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Photos,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Calendar,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Camera,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Gmail,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-09,Google Maps,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,Instagram,99.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-10,TikTok,63.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-10,Spotify,21.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,X,18.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-10,Discord,17.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,Safari,17.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,Snapchat,17.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-10,Quizlet,16.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,Facebook,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-10,Calendar,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,Camera,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,Gmail,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,Photos,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,Settings,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-10,Google Maps,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-11,ChatGPT,10.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-11,Safari,10.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-11,Google Docs,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-11,WhatsApp,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-11,Facebook,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-11,Instagram,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-11,Snapchat,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-11,Calendar,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-11,Gmail,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Safari,24.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Google Docs,19.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Quizlet,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Snapchat,12.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-12,Instagram,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-12,WhatsApp,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Discord,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Calendar,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Google Maps,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Settings,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-12,Camera,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-13,Notion,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-13,Quizlet,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-13,Safari,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-13,YouTube,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-13,Instagram,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,social_media
+P03,2026-11-13,Messenger,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-13,Discord,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P03,2026-11-13,Photos,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P03_app_usage_original.csv,other
+P04,2026-10-26,Temu,65.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-26,Instagram,50.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-26,Facebook,43.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-26,TikTok,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-26,Safari,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-26,YouTube,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-26,Amazon,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-27,Instagram,66.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-27,Facebook,47.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-27,TikTok,40.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-27,X,23.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-27,Temu,22.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-27,WhatsApp,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-27,Notes,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-27,Roblox,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-27,PayPal,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-28,TikTok,97.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-28,Instagram,75.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-28,YouTube,33.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-28,Facebook,12.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-28,Threads,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-28,Roblox,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-28,Gmail,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-28,X,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-28,Spotify,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-28,WhatsApp,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-29,Instagram,119.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-29,TikTok,80.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-29,X,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-29,Facebook,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-29,Messenger,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-29,Photos,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-29,WhatsApp,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-30,Instagram,300.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-30,TikTok,92.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-30,X,26.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-30,Facebook,22.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-30,Notes,19.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-30,YouTube,13.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-30,WhatsApp,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-30,Messenger,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-30,Temu,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-30,Photos,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-31,Instagram,108.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-31,TikTok,64.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-31,YouTube,29.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-31,Facebook,25.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-31,X,17.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-10-31,WhatsApp,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-31,Temu,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-31,Notes,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-31,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-10-31,Messenger,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-01,Instagram,118.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-01,TikTok,76.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-01,YouTube,45.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-01,X,31.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-01,Facebook,28.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-01,Messenger,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-01,Notes,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-01,Discord,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-01,Reddit,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-01,Teams,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-01,Safari,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,TikTok,116.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-02,Instagram,80.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-02,Waze,66.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,Temu,18.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,Spotify,16.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,Facebook,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-02,WhatsApp,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,YouTube,13.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,X,11.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-02,Discord,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,Roblox,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,Messenger,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,Threads,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,du,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-02,Phone,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-03,TikTok,75.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-03,Instagram,70.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-03,YouTube,22.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-03,X,20.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-03,Facebook,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-03,Roblox,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-03,Messenger,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-03,Threads,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-03,WhatsApp,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-03,Photos,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-03,Discord,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-03,Teams,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-04,Instagram,76.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-04,Facebook,67.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-04,X,64.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-04,TikTok,41.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-04,WhatsApp,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-04,Amazon,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-04,Safari,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-04,Discord,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-04,Messenger,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-04,Roblox,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-05,Instagram,129.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-05,Waze,129.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-05,TikTok,84.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-05,X,46.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-05,Facebook,36.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-05,Spotify,23.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-05,YouTube,19.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-05,Amazon,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-05,Notes,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-05,Roblox,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-05,WhatsApp,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-05,Safari,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-05,Temu,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-06,Waze,148.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-06,Instagram,105.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-06,Facebook,91.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-06,Spotify,37.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-06,TikTok,33.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-06,Roblox,26.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-06,WhatsApp,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-06,Amazon,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-06,Google Maps,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-06,Messages,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-06,X,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-06,Threads,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,Instagram,117.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-07,Waze,86.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,Spotify,69.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,Facebook,49.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-07,TikTok,33.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-07,Noon,22.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,WhatsApp,18.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,Photos,10.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,Temu,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,X,7.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-07,Notes,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,RTA Dubai,4.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,Messages,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,PayPal,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-07,Settings,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-08,Instagram,48.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-08,TikTok,34.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-08,Facebook,25.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-08,Clock,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-08,YouTube,13.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-08,Gmail,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-08,WhatsApp,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-08,Noon,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-09,Instagram,130.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-09,X,90.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-09,TikTok,66.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-09,YouTube,15.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-09,Facebook,13.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-09,Threads,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-09,WhatsApp,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-09,Camera,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-09,Messenger,0.6700,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-10,Instagram,93.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-10,Facebook,20.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-10,TikTok,16.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-10,X,8.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-10,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-10,WhatsApp,0.7500,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-10,Messenger,0.6700,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-11,YouTube,107.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-11,Instagram,68.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-11,Facebook,26.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-11,TikTok,19.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-11,X,13.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-11,Authenticator,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-11,WhatsApp,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-11,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-11,PayPal,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-11,Safari,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-12,Instagram,112.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-12,TikTok,58.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-12,Facebook,31.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-12,YouTube,24.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-12,X,18.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-12,Spotify,12.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-12,WhatsApp,6.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-12,Notes,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-12,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-12,Messenger,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-12,Threads,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-13,Instagram,95.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-13,TikTok,72.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-13,Facebook,27.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-13,YouTube,20.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-13,X,14.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,social_media
+P04,2026-11-13,Spotify,9.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-13,WhatsApp,5.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-13,Amazon,3.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-13,Photos,2.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-13,Messenger,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P04,2026-11-13,Notes,1.0000,11:00 PM,,built_in_screen_time,built_in_screen_time,Original source label retained.,False,P04_app_usage_original.csv,other
+P05,2026-10-26,WhatsApp,426.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-26,Mobile Legends: Bang Bang,150.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-26,Instagram,138.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-26,Call of Duty: Mobile,142.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-26,Facebook,85.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-26,Spotify,292.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-27,WhatsApp,404.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-27,Mobile Legends: Bang Bang,180.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-27,Instagram,163.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-27,Call of Duty: Mobile,135.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-27,Facebook,90.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-27,Spotify,315.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-28,WhatsApp,435.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-28,Mobile Legends: Bang Bang,172.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-28,Instagram,136.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-28,Call of Duty: Mobile,144.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-28,Facebook,84.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-28,Spotify,316.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-29,WhatsApp,468.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-29,Mobile Legends: Bang Bang,148.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-29,Instagram,165.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-29,Call of Duty: Mobile,144.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-29,Facebook,95.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-29,Spotify,292.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-30,WhatsApp,391.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-30,Mobile Legends: Bang Bang,181.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-30,Instagram,148.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-30,Call of Duty: Mobile,138.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-30,Facebook,93.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-30,Spotify,319.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-31,WhatsApp,394.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-31,Mobile Legends: Bang Bang,152.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-31,Instagram,164.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-31,Call of Duty: Mobile,134.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-10-31,Facebook,81.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-10-31,Spotify,286.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-01,WhatsApp,453.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-01,Mobile Legends: Bang Bang,159.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-01,Instagram,140.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-01,Call of Duty: Mobile,130.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-01,Facebook,82.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-01,Spotify,289.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-02,WhatsApp,397.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-02,Mobile Legends: Bang Bang,182.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-02,Instagram,135.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-02,Call of Duty: Mobile,126.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-02,Facebook,97.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-02,Spotify,308.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-03,WhatsApp,431.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-03,Mobile Legends: Bang Bang,148.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-03,Instagram,165.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-03,Call of Duty: Mobile,130.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-03,Facebook,98.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-03,Spotify,278.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-04,WhatsApp,459.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-04,Mobile Legends: Bang Bang,181.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-04,Instagram,141.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-04,Call of Duty: Mobile,120.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-04,Facebook,90.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-04,Spotify,301.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-05,WhatsApp,392.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-05,Mobile Legends: Bang Bang,182.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-05,Instagram,152.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-05,Call of Duty: Mobile,134.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-05,Facebook,90.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-05,Spotify,316.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-06,WhatsApp,449.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-06,Mobile Legends: Bang Bang,170.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-06,Instagram,135.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-06,Call of Duty: Mobile,146.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-06,Facebook,91.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-06,Spotify,316.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-07,WhatsApp,412.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-07,Mobile Legends: Bang Bang,148.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-07,Instagram,164.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-07,Call of Duty: Mobile,136.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-07,Facebook,99.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-07,Spotify,284.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-08,WhatsApp,389.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-08,Mobile Legends: Bang Bang,159.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-08,Instagram,133.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-08,Call of Duty: Mobile,143.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-08,Facebook,95.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-08,Spotify,302.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-09,WhatsApp,396.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-09,Mobile Legends: Bang Bang,147.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-09,Instagram,165.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-09,Call of Duty: Mobile,133.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-09,Facebook,98.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-09,Spotify,280.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-10,WhatsApp,440.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-10,Mobile Legends: Bang Bang,180.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-10,Instagram,132.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-10,Call of Duty: Mobile,119.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-10,Facebook,94.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-10,Spotify,299.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-11,WhatsApp,438.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-11,Mobile Legends: Bang Bang,153.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-11,Instagram,142.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-11,Call of Duty: Mobile,122.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-11,Facebook,82.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-11,Spotify,275.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-12,WhatsApp,393.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-12,Mobile Legends: Bang Bang,163.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-12,Instagram,160.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-12,Call of Duty: Mobile,147.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-12,Facebook,82.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-12,Spotify,310.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-13,WhatsApp,413.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-13,Mobile Legends: Bang Bang,180.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-13,Instagram,172.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-13,Call of Duty: Mobile,142.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other
+P05,2026-11-13,Facebook,84.0000,,yes,user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,social_media
+P05,2026-11-13,Spotify,322.0000,,no (plays while gaming),user_confirmed_real_records,simulated_from_self_reported_average,Contributor confirmed the records are real; the original CSV label is retained separately for audit.,False,P05_app_usage_original.csv,other

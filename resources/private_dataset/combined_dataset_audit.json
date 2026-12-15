@@ -1,0 +1,69 @@
+{
+  "participants_total": 5,
+  "participants_in_primary_model": 5,
+  "daily_rows_all": 95,
+  "daily_rows_primary_non_simulated": 95,
+  "daily_rows_simulated_excluded_from_primary": 0,
+  "app_rows_all": 1194,
+  "app_rows_non_simulated": 1194,
+  "app_rows_simulated": 0,
+  "dates": [
+    "2026-10-26",
+    "2026-11-13"
+  ],
+  "daily_rows_by_participant": {
+    "P01": 19,
+    "P02": 19,
+    "P03": 19,
+    "P04": 19,
+    "P05": 19
+  },
+  "app_rows_by_participant": {
+    "P01": 353,
+    "P02": 285,
+    "P03": 244,
+    "P04": 198,
+    "P05": 114
+  },
+  "source_label_counts_daily": {
+    "screen_time_app_usage_based_estimate": 38,
+    "self_reported_notes_total_from_built_in_screen_time": 38,
+    "user_confirmed_real_records": 19
+  },
+  "source_label_counts_apps": {
+    "built_in_screen_time": 1080,
+    "user_confirmed_real_records": 114
+  },
+  "original_source_label_counts_daily": {
+    "screen_time_app_usage_based_estimate": 38,
+    "self_reported_notes_total_from_built_in_screen_time": 38,
+    "simulated_from_self_reported_average": 19
+  },
+  "original_source_label_counts_apps": {
+    "built_in_screen_time": 1080,
+    "simulated_from_self_reported_average": 114
+  },
+  "duplicate_daily_keys": 0,
+  "duplicate_app_entries": 0,
+  "ee_daily_duplicate_file_identical": true,
+  "phone_hours_field_policy": "Use Phone Hours when present; for P05 only, use Total Phone Hours. Keep alternate phone-hour fields and source labels for audit.",
+  "social_media_app_rule": [
+    "facebook",
+    "instagram",
+    "snapchat",
+    "tiktok",
+    "twitter",
+    "x"
+  ],
+  "user_confirmed_real_override": "The contributor confirmed P05 records are real. The source label in the provided P05 CSVs said simulated_from_self_reported_average; the combined data uses user_confirmed_real_records and preserves the original labels in original_data_source_label and source_files/.",
+  "primary_model_note": "All five contributors are included in primary model evaluation. P05 is included following the user's correction; the conflicting original source labels are retained for audit.",
+  "primary_mean_metrics": {
+    "phone_hours": 7.6863,
+    "social_media_hours": 3.3486,
+    "sleep_hours": 6.6158,
+    "stress_score": 5.7474,
+    "productivity_score": 6.6632,
+    "app_log_hours": 8.4479
+  },
+  "phone_hours_disagreement_mean_absolute": 0.2961
+}

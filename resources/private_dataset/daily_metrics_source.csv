@@ -1,0 +1,20 @@
+﻿DATE,Phone Hours,Stress (1-10),Productivity (1-10),Sleep (in hours),Total Phone Hours,data_source
+26/10/2026,5.8,6,5,6.9,5.4,screen_time_app_usage_based_estimate
+27/10/2026,6.2,7,6,7,5.8,screen_time_app_usage_based_estimate
+28/10/2026,7.9,8,6,6.9,7.5,screen_time_app_usage_based_estimate
+29/10/2026,6.3,6,6,7.3,5.9,screen_time_app_usage_based_estimate
+30/10/2026,7.8,7,5,6.5,7.4,screen_time_app_usage_based_estimate
+31/10/2026,7.3,8,5,6.7,6.9,screen_time_app_usage_based_estimate
+01/11/2026,5.6,6,6,7.1,5.2,screen_time_app_usage_based_estimate
+02/11/2026,6,7,6,7.2,5.6,screen_time_app_usage_based_estimate
+03/11/2026,6.2,7,5,7.3,5.8,screen_time_app_usage_based_estimate
+04/11/2026,7,7,5,6.6,6.6,screen_time_app_usage_based_estimate
+05/11/2026,5.2,6,6,7,4.8,screen_time_app_usage_based_estimate
+06/11/2026,6.7,7,6,6.9,6.3,screen_time_app_usage_based_estimate
+07/11/2026,6.4,6,5,7.1,6,screen_time_app_usage_based_estimate
+08/11/2026,5.6,7,6,7.4,5.2,screen_time_app_usage_based_estimate
+09/11/2026,6,7,6,6.7,5.6,screen_time_app_usage_based_estimate
+10/11/2026,6.2,6,6,6.9,5.8,screen_time_app_usage_based_estimate
+11/11/2026,7,7,5,6.9,6.6,screen_time_app_usage_based_estimate
+12/11/2026,5.2,7,6,7.3,4.8,screen_time_app_usage_based_estimate
+13/11/2026,6.7,6,6,7.2,6.3,screen_time_app_usage_based_estimate
